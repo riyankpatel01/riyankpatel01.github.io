@@ -50,6 +50,11 @@
   .about p{color:var(--muted);margin-bottom:14px}
   .facts .card{padding:18px 20px;margin-bottom:12px}
   .facts b{display:block;font-size:.8rem;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:1px}
+  .projects{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .project{display:flex;flex-direction:column}
+  .project p{flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .tags span{font-size:.75rem;padding:4px 10px;border-radius:999px;background:rgba(91,140,255,.12);color:var(--accent)}
   .contact{text-align:center}
   .contact .btns{justify-content:center}
   footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
@@ -62,6 +67,7 @@
   <a href="#" class="logo">Riyank<span>.</span></a>
   <ul>
     <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#services">What I Build</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
@@ -91,6 +97,28 @@
     <div class="card"><b>Company</b>Green Cube Solutions</div>
     <div class="card"><b>Education</b>M.Sc. IT</div>
     <div class="card"><b>Location</b>Ahmedabad, Gujarat, India</div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Featured projects</h2>
+  <p class="sub">Open-source work on GitHub.</p>
+  <div class="grid projects">
+    <a class="card project" href="https://github.com/riyankpatel01/node-store-api" target="_blank" rel="noopener">
+      <div class="icon">🛒</div><h3>Node Store API</h3>
+      <p>REST API with JWT auth, role-based access, validation, pagination, search and an automated test suite.</p>
+      <div class="tags"><span>Node.js</span><span>Express</span><span>MySQL</span><span>JWT</span></div>
+    </a>
+    <a class="card project" href="https://github.com/riyankpatel01/php-task-manager" target="_blank" rel="noopener">
+      <div class="icon">✅</div><h3>TaskFlow: PHP Task Manager</h3>
+      <p>Secure task manager with auth, priorities, due dates, search and filters, plus CSRF, XSS and SQLi protection.</p>
+      <div class="tags"><span>PHP 8</span><span>MySQL</span><span>PDO</span></div>
+    </a>
+    <a class="card project" href="https://github.com/riyankpatel01/smart-lead-manager" target="_blank" rel="noopener">
+      <div class="icon">📇</div><h3>Smart Lead Manager</h3>
+      <p>WordPress plugin that captures leads with a shortcode form and manages them with statuses, notes and CSV export.</p>
+      <div class="tags"><span>WordPress</span><span>PHP</span><span>MySQL</span></div>
+    </a>
   </div>
 </div></section>
 
